@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "title": "Glassmorphism Tutorial",
+    "description": "Learn to create stunning frosted glass effects with advanced CSS techniques",
+    "category": "UI Design",
+    "thumbnail": "glassmorphism",
+    "url": "/tutorials/glassmorphism",
+    "featured": true,
+    "createdAt": "2024-01-15"
+  },
+  {
+    "Id": 2,
+    "title": "3D Card Animations",
+    "description": "Master the art of creating realistic 3D card transforms and animations",
+    "category": "Animation",
+    "thumbnail": "3d-cards",
+    "url": "/tutorials/3d-cards",
+    "featured": true,
+    "createdAt": "2024-01-10"
+  },
+  {
+    "Id": 3,
+    "title": "Advanced Grid Layouts",
+    "description": "Build complex, responsive layouts using CSS Grid and modern techniques",
+    "category": "Layout",
+    "thumbnail": "grid-layouts",
+    "url": "/tutorials/grid-layouts",
+    "featured": false,
+    "createdAt": "2024-01-05"
+  },
+  {
+    "Id": 4,
+    "title": "Gradient Magic",
+    "description": "Create eye-catching gradient effects and animations for modern web design",
+    "category": "Visual Effects",
+    "thumbnail": "gradients",
+    "url": "/tutorials/gradients",
+    "featured": true,
+    "createdAt": "2023-12-28"
+  },
+  {
+    "Id": 5,
+    "title": "Parallax Scrolling",
+    "description": "Implement smooth parallax effects that create depth and visual interest",
+    "category": "Animation",
+    "thumbnail": "parallax",
+    "url": "/tutorials/parallax",
+    "featured": false,
+    "createdAt": "2023-12-20"
+  },
+  {
+    "Id": 6,
+    "title": "Microinteractions",
+    "description": "Design delightful micro-interactions that enhance user experience",
+    "category": "UX Design",
+    "thumbnail": "microinteractions",
+    "url": "/tutorials/microinteractions",
+    "featured": true,
+    "createdAt": "2023-12-15"
+  }
+]

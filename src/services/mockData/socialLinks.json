@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "platform": "About",
+    "url": "/about",
+    "icon": "User"
+  },
+  {
+    "Id": 2,
+    "platform": "Patreon",
+    "url": "https://patreon.com",
+    "icon": "Heart"
+  },
+  {
+    "Id": 3,
+    "platform": "Dribbble",
+    "url": "https://dribbble.com",
+    "icon": "Dribbble"
+  },
+  {
+    "Id": 4,
+    "platform": "YouTube",
+    "url": "https://youtube.com",
+    "icon": "Youtube"
+  },
+  {
+    "Id": 5,
+    "platform": "Instagram",
+    "url": "https://instagram.com",
+    "icon": "Instagram"
+  }
+]

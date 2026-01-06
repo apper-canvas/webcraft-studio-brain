@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "name": "Fintech Dashboard",
+    "description": "Modern banking interface with real-time data visualization",
+    "imageUrl": "fintech-dashboard",
+    "tags": ["React", "D3.js", "Tailwind"],
+    "link": "/projects/fintech-dashboard",
+    "featured": true
+  },
+  {
+    "Id": 2,
+    "name": "E-commerce Platform",
+    "description": "Full-featured shopping experience with advanced filtering",
+    "imageUrl": "ecommerce-platform",
+    "tags": ["Next.js", "Redux", "Stripe"],
+    "link": "/projects/ecommerce-platform",
+    "featured": true
+  },
+  {
+    "Id": 3,
+    "name": "Portfolio Template",
+    "description": "Minimalist portfolio design with smooth animations",
+    "imageUrl": "portfolio-template",
+    "tags": ["React", "Framer Motion", "GSAP"],
+    "link": "/projects/portfolio-template",
+    "featured": false
+  }
+]
